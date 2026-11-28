@@ -1,16 +1,31 @@
-# React + Vite
+# The Good Newsroom
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A 10-day prayer and fasting devotional built with React and Vite.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Build
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm run build
+```
 
-## Expanding the ESLint configuration
+The production build is written to `dist/`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Deploying to GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` builds the site and publishes it to GitHub Pages whenever `main` is pushed.
+
+1. In the GitHub repository, open **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow manually from the **Actions** tab).
+4. The site will be available at:
+
+   **https://xenaria.github.io/the-good-newsroom/**
+
+The workflow sets `BASE_PATH=/the-good-newsroom/` while building so that the CSS, JavaScript, and images resolve under the project page path. If the repository is renamed or a custom domain is added, update that value in the workflow and the `base` setting in `vite.config.js`.

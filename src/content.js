@@ -7,7 +7,7 @@ export const publication = {
 };
 
 export const images = {
-  hero: "/newsroom-cover.jpeg",
+  hero: `${import.meta.env.BASE_URL}newsroom-cover.jpeg`,
   heroAlt: "A reader holding a copy of The Good Newsroom newspaper"
 };
 
